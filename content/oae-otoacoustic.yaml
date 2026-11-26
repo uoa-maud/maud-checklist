@@ -46,6 +46,7 @@ cards:
     - "\"size of the hold\" corrected to \"hole\"."
 
 - id: OAE-02
+  also_pods: [spp-teoae]
   title: Record and read TEOAEs
   mode: READ-DO
   source: "11.4"
@@ -69,6 +70,7 @@ cards:
     - "\"pSPL\" written as \"peSPL\" (peak-equivalent SPL). Confirm which unit your equipment displays."
 
 - id: OAE-03
+  also_pods: [spp-dpoae]
   title: Record and read DPOAEs
   mode: READ-DO
   source: "11.5"
@@ -124,3 +126,19 @@ differences:
     bpg: "SNR ≥ 6 dB per half-octave band, in at least two bands (the screening criterion; stricter criteria can be set). Whole-waveform reproducibility (e.g. > 70%) is no longer used as the criterion."
     why: "Our 3 dB is lenient compared with the BSA and with our own 6 dB DPOAE criterion."
     status: To discuss
+  spp-teoae:
+    title: "TEOAE presence criteria"
+    cards: OAE-02
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "A band is present if SNR ≥ 3 dB."
+    bpg: "Present: band ≥ −5 dB SPL and SNR ≥ 6 dB in at least two half-octave bands, and overall emission > 0 dB SPL. Absent: SNR < 6 dB with noise ≤ −5 dB SPL. Otherwise inconclusive. Repeats agree within ±5 dB."
+    why: "Matches BSA (2025; see bsa-teoae). Our 3 dB criterion is much more lenient."
+    status: "SPP draft: for discussion"
+  spp-dpoae:
+    title: "DPOAE categories outside UNHSEIP"
+    cards: OAE-03
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "UNHSEIP criteria for everyone: SNR ≥ 6 dB (or ≥ 5 dB next to a pass), amplitude ≥ −5 dB SPL."
+    bpg: "Normal: amplitude ≥ 0 dB SPL and SNR ≥ 6 dB. Abnormal: amplitude < 0 dB SPL with SNR ≥ 6 dB. Absent: SNR < 6 dB with a low noise floor. UNHSEIP clients excluded."
+    why: "A DP at −3 dB SPL passes UNHSEIP but is 'abnormal' in the SPP. Option: UNHSEIP criteria for UNHSEIP clients only."
+    status: "SPP draft: for discussion"

@@ -12,6 +12,7 @@ cards:
 
 # ---------------------------------------------------------------- PTA-01
 - id: PTA-01
+  also_pods: [spp-noise]
   title: Prepare the room and instruct the patient
   mode: DO-CONFIRM
   source: "4.1, 4.2"
@@ -117,6 +118,7 @@ cards:
 
 # ---------------------------------------------------------------- PTA-03
 - id: PTA-03
+  also_pods: [spp-iaa-inserts]
   title: Fit the transducers
   mode: READ-DO
   source: "4.3.1-4.3.3"
@@ -202,6 +204,7 @@ cards:
 
 # ---------------------------------------------------------------- PTA-05
 - id: PTA-05
+  also_pods: [spp-stimulus, spp-frequencies]
   title: Find air conduction thresholds
   mode: READ-DO
   source: "4.6"
@@ -279,6 +282,7 @@ cards:
 
 # ---------------------------------------------------------------- PTA-06
 - id: PTA-06
+  also_pods: [spp-bc-when]
   title: Find bone conduction thresholds
   mode: READ-DO
   source: "4.7, 4.8, 4.9"
@@ -338,6 +342,7 @@ cards:
 
 # ---------------------------------------------------------------- PTA-07
 - id: PTA-07
+  also_pods: [spp-documentation]
   title: Record the audiogram
   mode: DO-CONFIRM
   source: "4.5"
@@ -377,6 +382,7 @@ cards:
 
 # ---------------------------------------------------------------- MSK-01
 - id: MSK-01
+  also_pods: [spp-iaa-inserts, spp-bc-mask]
   title: Decide when to mask
   mode: READ-DO
   source: "5.1"
@@ -435,6 +441,7 @@ cards:
 
 # ---------------------------------------------------------------- MSK-02
 - id: MSK-02
+  also_pods: [spp-oef]
   title: Mask with the plateau method
   mode: READ-DO
   source: "5.2"
@@ -542,6 +549,7 @@ cards:
 
 # ---------------------------------------------------------------- MSK-04
 - id: MSK-04
+  also_pods: [spp-oef]
   title: Mask bone conduction with the step method
   mode: READ-DO
   source: "5.3.2"
@@ -588,45 +596,45 @@ cards:
 # ---------------------------------------------------------------- Points of difference
 differences:
   insert-depth:
-    label: NZAS PTA BPG (2021)
+    label: NZAS PTA BPG (2024)
     title: Insert depth for the insert IAA values
     ours: "Use insert IAA and OEF values when the foam tip is at intermediate (flush) depth or deeper."
-    bpg: "NZAS BPG Adult PTA (2021) says insert values apply only when the insert is inserted deeply; otherwise use supra-aural values."
+    bpg: "NZAS BPG Adult PTA (2024) says insert values apply only when the insert is inserted deeply; otherwise use supra-aural values."
     why: "Flush (intermediate) depth is achievable and comfortable for most adults; deep insertion is often uncomfortable. To confirm: the rationale and the evidence for IAA at intermediate depth."
     status: To confirm (MS)
   oef-depth:
-    label: NZAS PTA BPG (2021)
+    label: NZAS PTA BPG (2024)
     title: Insert depth for occlusion effect factors
     ours: "Insert OEFs (10, 10, 0 dB) apply at intermediate depth or deeper."
-    bpg: "NZAS BPG Adult PTA (2021): insert OEFs apply only when the insert is inserted deeply."
+    bpg: "NZAS BPG Adult PTA (2024): insert OEFs apply only when the insert is inserted deeply."
     why: "As for IAA. To confirm."
     status: To confirm (MS)
   threshold-definition:
-    label: NZAS PTA BPG (2021)
+    label: NZAS PTA BPG (2024)
     title: Threshold definition
     ours: "Lowest level with responses on at least 2 of 3 presentations (March 2026 did not say ascending; this draft adds it)."
-    bpg: "NZAS BPG (2021): responses on at least half of ascending trials, with a minimum of 2 of 3 ascending presentations."
+    bpg: "NZAS BPG (2024): responses on at least half of ascending trials, with a minimum of 2 of 3 ascending presentations."
     why: "Wording difference only. This draft aligns with the BPG."
     status: Aligned in draft
   retest:
-    label: NZAS PTA BPG (2021); BSA (2018)
+    label: NZAS PTA BPG (2024); BSA (2018)
     title: Reliability retest criterion
     ours: "Retest 1 kHz in one ear (no pass criterion given in March 2026)."
-    bpg: "NZAS BPG (2021): if the retest differs by more than ±5 dB, retest other frequencies and cross-check with speech and immittance. BSA (2018) agrees: within 5 dB, keep the better threshold; more than 5 dB, investigate and re-instruct."
+    bpg: "NZAS BPG (2024): if the retest differs by more than ±5 dB, retest other frequencies and cross-check with speech and immittance. BSA (2018) agrees: within 5 dB, keep the better threshold; more than 5 dB, investigate and re-instruct."
     why: "No reason recorded. NZ and UK guidance agree. Proposed: adopt the ±5 dB criterion."
     status: To confirm (MS)
   test-limit:
-    label: NZAS PTA BPG (2021)
+    label: NZAS PTA BPG (2024)
     title: Upper test limit
     ours: "Test up to the audiometer limit or 110 dB HL, whichever is lower."
-    bpg: "NZAS BPG (2021): test to the maximum limit of the audiometer, monitoring comfort above 80 dB HL in 10 or 5 dB steps."
+    bpg: "NZAS BPG (2024): test to the maximum limit of the audiometer, monitoring comfort above 80 dB HL in 10 or 5 dB steps."
     why: "110 dB HL may be a comfort and safety limit for student clinics. To confirm."
     status: To confirm (MS)
   bc-criterion:
-    label: NZAS PTA BPG (2021)
+    label: NZAS PTA BPG (2024)
     title: When to test bone conduction
     ours: "Test bone conduction if air conduction shows a hearing loss."
-    bpg: "NZAS BPG (2021): when air conduction thresholds are > 20 dB HL."
+    bpg: "NZAS BPG (2024): when air conduction thresholds are > 20 dB HL."
     why: "March 2026 does not define \"hearing loss\" here; elsewhere it uses > 15 dB HL as the limit of normal. To confirm which cut-off we teach."
     status: To confirm (MS)
   bsa-iaa-inserts:
@@ -677,4 +685,67 @@ differences:
     bpg: "BC normally only from 500 Hz to 2 kHz, because of bone vibrator limits; not every frequency in every case."
     why: "We test 4 kHz routinely, as the NZAS does. Students should know the BSA limits BC to 500 Hz–2 kHz."
     status: For information
-
+  spp-noise:
+    title: "Recent noise exposure window"
+    cards: PTA-01
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "Loud noise in the last 24 hours (BSA)."
+    bpg: "Recent noise exposure within 16 hours."
+    why: "Ours is more cautious. Keep 24 hours and note the NZAS minimum."
+    status: "SPP draft: for discussion"
+  spp-iaa-inserts:
+    title: "Insert IAA values and depth"
+    cards: PTA-03, MSK-01
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "Inserts 60 dB at 250 Hz–1 kHz, 50 dB at 1.5–8 kHz, at flush depth or deeper. Supra-aural 40 dB."
+    bpg: "Inserts 50 dB at all frequencies when the foam is flush with or inside the canal entrance; a shallow insert uses supra-aural values. Supra- and circum-aural 40 dB; BC 0 dB."
+    why: "Supports our flush-depth teaching (see insert-depth) but lowers low-frequency insert IAA by 10 dB, so students mask more often. Masking simulator would need updating."
+    status: "SPP draft: for discussion"
+  spp-oef:
+    title: "Occlusion effect factors"
+    cards: MSK-02, MSK-04
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "Supra-aural 30/20/10 dB at 250/500/1k Hz; inserts at flush or deeper 10/10/0 dB."
+    bpg: "Supra-aural +20 (500 Hz) and +10 (1 kHz); inserts '(deep)' +10 and 0. No 250 Hz value (no routine 250 Hz BC). Not added if the non-test ear has an ABG ≥ 20 dB."
+    why: "Values agree at 500 Hz and 1 kHz. The SPP labels insert OEFs 'deep' but its IAA 'flush': inconsistent (see oef-depth)."
+    status: "SPP draft: for discussion"
+  spp-bc-mask:
+    title: "When to mask bone conduction"
+    cards: MSK-01
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "ABG ≥ 15 dB and AC > 15 dB HL in the test ear."
+    bpg: "ABG ≥ 15 dB and AC > 20 dB HL in the test ear (Appendix 1; §8.1 gives only the ABG rule)."
+    why: "Small change; would match the BC testing rule below."
+    status: "SPP draft: for discussion"
+  spp-bc-when:
+    title: "When to test bone conduction"
+    cards: PTA-06
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "When AC shows a hearing loss."
+    bpg: "Standard: BC at 0.5–4 kHz wherever AC > 20 dB HL. Guideline: also test BC with normal AC if a third-window disorder (e.g. SSCD) is suspected."
+    why: "Settles bc-criterion. The third-window guideline is new and links to vestibular teaching."
+    status: "SPP draft: for discussion"
+  spp-stimulus:
+    title: "Steady, pulsed or warble tones"
+    cards: PTA-05
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "Steady tones; warble only if tinnitus interferes."
+    bpg: "Steady, pulsed or warble are all acceptable up to 8 kHz in 5 dB steps, if documented (Lentz et al., 2017)."
+    why: "The NZAS 2024 PTA BPG and BSA (2018) both advise against pulsed tones. Decide whether to keep steady as default but accept documented pulsed tones."
+    status: "SPP draft: for discussion"
+  spp-frequencies:
+    title: "Routine 3 and 6 kHz; extended high frequencies"
+    cards: PTA-05
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "Routine 3 and 6 kHz; inter-octaves when needed."
+    bpg: "Standard: octaves 250 Hz–8 kHz; inter-octaves when adjacent octaves differ by ≥ 20 dB or with complaints and normal thresholds; 1.5/3/6 kHz if NIHL is suspected. Guideline: all inter-octaves; 9–16 kHz for monitoring, tinnitus or ototoxicity. Retest 1 kHz within ±5 dB (guideline)."
+    why: "We exceed the minimum. Routine 3 and 6 kHz becomes UoA practice. Settles retest (±5 dB)."
+    status: "SPP draft: for discussion"
+  spp-documentation:
+    title: "Departures, consent and records"
+    cards: PTA-07
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "PTA-07 audiogram fields (ASHA 2005 minimum)."
+    bpg: "Any departure from a Practice Standard must be recorded with the clinical rationale ('insufficient time' is not one). Record consent, who was present, tests, conclusions and the agreed plan. Daily equipment checks; calibration record with the IANZ provider."
+    why: "Worth adding to PTA-07 and the general guidance."
+    status: "SPP draft: for discussion"

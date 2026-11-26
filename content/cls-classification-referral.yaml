@@ -8,6 +8,7 @@ module:
 cards:
 
 - id: CLS-01
+  also_pods: [spp-classification]
   title: Describe the audiogram
   mode: DO-CONFIRM
   source: "6"
@@ -60,6 +61,7 @@ cards:
     - "Rising: \"> 5 dB decrease per threshold per octave\" reworded."
 
 - id: CLS-02
+  also_pods: [nzas-tinnitus, spp-asymmetry, spp-sshl, spp-tinnitus, spp-referral-list]
   title: Decide on onward referral
   mode: READ-DO
   source: "6.1, 6.2, 10.3.2, 14; NZAS PTA BPG (2021) section 11; NZAS SSHL BPG (2020)"
@@ -125,7 +127,7 @@ cards:
     - "Durakovic, N., Valente, M., Goebel, J. A., & Wick, C. C. (2019). What defines asymmetric sensorineural hearing loss? The Laryngoscope, 129(5), 1023–1024."
     - "National Institute for Health and Care Excellence. (2018). Hearing loss in adults: assessment and management (NG98)."
   fixes:
-    - "Asymmetry, red flags and sudden SNHL rewritten to follow NZAS PTA BPG (2021) section 11 and the NZAS SSHL BPG (2020)."
+    - "Asymmetry, red flags and sudden SNHL rewritten to follow NZAS PTA BPG (2024) sections 11–12 and the NZAS SSHL BPG (2020)."
     - "Sudden SNHL definition (≥ 30 dB over 3 consecutive frequencies) and the NZAS referral pathway (GP or ENT within 24 hours, ED, ACC) added."
     - "Stroke signs from Section 14 brought onto this card as a Stop note."
     - "Broken cross-reference in 10.3.2 (\"See also Table 1 (4.6.1.) 3.7.1.\") replaced by this card."
@@ -133,18 +135,18 @@ cards:
 
 differences:
   asnhl-definition:
-    title: Second asymmetry criterion
+    title: "Asymmetry criteria (2024 update)"
     cards: CLS-02
-    label: NZAS PTA BPG (2021)
-    ours: "March 2026 also refers for ≥ 15 dB at any two frequencies from 2 to 8 kHz (Durakovic et al., 2019)."
-    bpg: "≥ 20 dB at two or more adjacent frequencies only (Dawes, 1998), even if another cause seems to explain it. Criteria may differ by region; check with local ENT."
-    why: "Keep the extra criterion only if Auckland-region ENT services have agreed it."
-    status: To confirm (MS)
+    label: "NZAS PTA BPG (2024)"
+    ours: "≥ 20 dB at two adjacent frequencies (Dawes, 1998, from the 2021 BPG), plus ≥ 15 dB at any two frequencies from 2 to 8 kHz (Durakovic et al., 2019)."
+    bpg: "NZAS 2024 BPG, from the NZSOHNS AGM (Oct 2024): 30 dB at 1 frequency, or 15 dB at 2 adjacent, or 10 dB at 3 adjacent, even if another cause seems to explain it. Under 75: refer direct to ORL. 75–80 with no red flags: via GP. Over 80 with no red flags: no referral; monitor yearly. Red flags: facial dysaesthesia, unusual balance or coordination problems, unusual headaches, facial weakness. Check local ORL criteria."
+    why: "Our criteria predate the 2024 update. Agreed with NZ ENTs, so the case to align is strong."
+    status: "Recommend align"
   asnhl-nice:
     title: International asymmetry criterion
     cards: CLS-02
     label: NICE NG98 (UK, 2018)
-    ours: "≥ 20 dB at two adjacent frequencies (NZAS)."
+    ours: "≥ 20 dB at two adjacent frequencies (2021 NZAS criterion)."
     bpg: "≥ 15 dB at any two adjacent frequencies, as the threshold for MRI."
     why: "Regional criterion set with UK ENT services. Context for teaching, not a standard for NZ."
     status: For information
@@ -152,7 +154,7 @@ differences:
     title: Red flags not in our list
     cards: CLS-02
     label: NICE NG98 (UK, 2018)
-    ours: "Neurological signs, unilateral tinnitus, Ménière's cluster, sudden loss (NZAS list)."
+    ours: "Neurological signs, unilateral tinnitus, Ménière's cluster, sudden loss (from the 2021 NZAS list)."
     bpg: "Also: pulsatile tinnitus, tinnitus that has changed or causes distress, fluctuating loss not linked to a cold, recurrent or unresolved vertigo; one-sided loss with facial droop or altered sensation within 24 hours."
     why: "Pulsatile tinnitus and fluctuating loss are widely taught red flags. Consider adding them."
     status: To discuss
@@ -164,3 +166,51 @@ differences:
     bpg: "Loss over ≤ 3 days, within the last 30 days: seen within 24 hours. Onset more than 30 days ago, or worsening over 4–90 days: seen within 2 weeks."
     why: "Gives students a way to grade urgency when a patient presents late. NZAS does not cover late presentation."
     status: To discuss
+  nzas-tinnitus:
+    title: "Unilateral tinnitus referral (2024 update)"
+    cards: CLS-02
+    label: "NZAS PTA BPG (2024)"
+    ours: "Refer unilateral tinnitus even with a symmetrical audiogram (2021 BPG)."
+    bpg: "Asymmetric non-pulsatile tinnitus: review with audiometry; refer to ORL only if the audiometric asymmetry criteria are met; otherwise repeat audiometry in 6–12 months to check for an evolving asymmetry."
+    why: "Our rule comes from the superseded 2021 BPG. Pulsatile tinnitus still warrants referral (see red-flags-nice)."
+    status: "Recommend align"
+  spp-classification:
+    title: "Degree of hearing loss"
+    cards: CLS-01
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "Clark/Goodman: normal −10 to 15; slight 16–25; mild 26–40 … profound > 90 (same as the NZAS 2024 PTA BPG)."
+    bpg: "Guideline: normal ≤ 20; mild 21–40; moderate 41–55; moderately severe 56–70; severe 71–90; profound ≥ 91. No 'slight'."
+    why: "Changes every audiogram description, and changes NZ practice, not just ours. Matches UNHSEIP's ≤ 20 dB HL. Probably wait for the final SPP."
+    status: "SPP draft: for discussion"
+  spp-asymmetry:
+    title: "Asymmetry referral: age criteria dropped"
+    cards: CLS-02
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "≥ 20 dB at two adjacent frequencies, or ≥ 15 dB at any two frequencies from 2 to 8 kHz."
+    bpg: "Same audiometric rule as the NZAS 2024 BPG (30 dB at 1, 15 dB at 2 adjacent, or 10 dB at 3 adjacent frequencies), but without the BPG's age criteria or its advice to check local ORL criteria. No frequency range, AC/BC basis or source given."
+    why: "Our criterion is already out of date against the 2024 BPG (see asnhl-definition). Dropping the age criteria makes the SPP more referral-heavy than the BPG."
+    status: "SPP draft: for discussion"
+  spp-sshl:
+    title: "Sudden SNHL definition and pathway"
+    cards: CLS-02
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "Refer any idiopathic sudden SNHL, whatever its configuration; GP or ENT within 24 hours; ED with neurological signs."
+    bpg: "≥ 30 dB at ≥ 3 consecutive frequencies over ≤ 72 hours = medical emergency; refer as soon as possible; copy the GP. No reference ear and no follow-up pathway (the 2024 BPG has both)."
+    why: "Teach the definition with the 2024 BPG reference (previous audiogram or opposite ear). Keep our wider net and the ED route."
+    status: "SPP draft: for discussion"
+  spp-tinnitus:
+    title: "Tinnitus referral wording"
+    cards: CLS-02
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "Refer unilateral tinnitus even with a symmetrical audiogram."
+    bpg: "Refer persistent tinnitus that is unilateral, pulsatile, changed or high-impact. This contradicts the NZAS 2024 BPG for non-pulsatile unilateral tinnitus (see nzas-tinnitus)."
+    why: "Worth raising in consultation."
+    status: "SPP draft: for discussion"
+  spp-referral-list:
+    title: "Other referral criteria"
+    cards: CLS-02
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "Neurological signs, unilateral tinnitus, Ménière's cluster, sudden loss; stroke signs → call 111."
+    bpg: "Also: facial dysaesthesia, new balance problems, fluctuating SNHL, OME not under a specialist, pulsatile tinnitus, otorrhoea, otalgia, abnormal TM or outer ear, APD, implant candidacy, suspected meningitis. Consent to referral documented. No stroke red flags."
+    why: "Consider adding the missing items. Keep our stroke and 111 guidance."
+    status: "SPP draft: for discussion"

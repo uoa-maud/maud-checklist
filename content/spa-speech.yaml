@@ -8,6 +8,7 @@ module:
 cards:
 
 - id: SPA-01
+  also_pods: [spp-speech-xcheck]
   title: Measure the PI function with CVC words
   mode: READ-DO
   source: "7, 7.1–7.3"
@@ -105,6 +106,7 @@ cards:
     - "\"conversation to dB HL\" corrected to \"conversion\"."
 
 - id: SPA-03
+  also_pods: [spp-speech-xcheck]
   title: Find the speech detection threshold
   mode: READ-DO
   source: "7.5"
@@ -202,3 +204,11 @@ differences:
     bpg: "NZAS Speech BPG (2016): normal or slight loss, start at 50 dB HL; < 50 dB HL add 25 dB. Raise by 5–10 dB."
     why: "No reason recorded for 40 vs 50 dB HL or the larger step. Neither covers 2 kHz ≥ 80 dB HL."
     status: To confirm (MS)
+  spp-speech-xcheck:
+    title: "Speech cross-checks"
+    cards: SPA-01, SPA-03
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "SDT 'agrees' with the best pure-tone threshold; HPL within 15 dB of 1 kHz (flat) or the 2–4 kHz average (sloping). First level: 2 kHz ≤ 15 → 40 dB HL; 20–45 → +25 dB."
+    bpg: "SDT within ±10 dB of the best threshold 250 Hz–4 kHz; HPL within ±15 dB; or SRT within ±10 dB of the relevant PTA. First level (Guthrie, 2009): 2 kHz < 50 → +25 dB. Guideline: at least one speech-in-noise test where indicated."
+    why: "Add the ±10 dB SDT figure. Our start level is closer to the SPP than to the 2016 BPG. SRT and speech in noise are optional additions."
+    status: "SPP draft: for discussion"

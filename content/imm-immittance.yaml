@@ -8,6 +8,7 @@ module:
 cards:
 
 - id: IMM-01
+  also_pods: [spp-imm-contra]
   title: Run tympanometry
   mode: READ-DO
   source: "9.1, 9.2"
@@ -62,6 +63,7 @@ cards:
     - "Cavity tolerance clarified: ±5% or ±0.1 cm³, whichever is greater (BSA 2026; matches NZAS 2018). 5.0 cm³ range corrected from 4.8–5.2 to 4.75–5.25 cm³."
 
 - id: IMM-02
+  also_pods: [spp-tymp-norms-adult]
   title: Classify the tympanogram
   mode: READ-DO
   source: "9.2, 9.3"
@@ -103,6 +105,7 @@ cards:
     - "Figure 9 redrawn."
 
 - id: IMM-03
+  also_pods: [spp-art-max, spp-art-status]
   title: Measure acoustic reflex thresholds
   mode: READ-DO
   source: "9.4"
@@ -207,3 +210,35 @@ differences:
     bpg: "−50 to +50 daPa normal in adults, but down to −100 daPa may be of little significance alone; children down to −150 daPa may be insignificant. Peak pressure can overestimate middle ear pressure by 30–70 daPa."
     why: "Supports reading pressure alongside the low-frequency air-bone gap, not alone."
     status: For information
+  spp-imm-contra:
+    title: "Contraindications to immittance"
+    cards: IMM-01
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "Do not test within 3 months of middle ear surgery, or with otitis externa or other discomfort."
+    bpg: "Ossicular or TM reconstruction within the last 6 months: get ENT guidance first. Otitis externa or otalgia: test only if clinically justified, with explicit consent, an agreed stop signal and the unaffected ear first. Otorrhoea: do not test. Take care with pressure sweeps if pressure-induced vertigo or a fistula is suspected."
+    why: "Longer post-surgery window; otitis externa becomes a consented, conditional test. Otorrhoea is a hard stop in both."
+    status: "SPP draft: for discussion"
+  spp-tymp-norms-adult:
+    title: "Adult tympanometry norms"
+    cards: IMM-02
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "ASHA (1990): Y 0.3–1.4 mmho; MEP ±100 daPa; TW 50–110 daPa; ECV 0.6–1.5 cm³."
+    bpg: "Age 14 and over: Y 0.3–1.6; TPP +100 to −100 daPa; ECV 0.6–2.2 cm³. A peak means TW < 250 daPa. Type B reported with low, normal or high ECV; Cs and Cd subtypes. Same values as BSA (2026), from Hunter & Sanford (2015)."
+    why: "An ECV of 1.6–2.2 cm³ or Y of 1.5–1.6 is abnormal for us but normal in the SPP. Our 'B-high usually > 2.5 cm³' sits above the SPP's 2.2 cm³ limit."
+    status: "SPP draft: for discussion"
+  spp-art-max:
+    title: "Maximum reflex stimulus level"
+    cards: IMM-03, PIM-02
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "No higher than 105 dB HL unless there is a conductive or mixed loss at that frequency. Paediatric BBN to 95 dB HL."
+    bpg: "Must not exceed 105 dB HL for tones or 95 dB SPL for broadband noise. No exception for conductive loss."
+    why: "Safety limit. Check how our meters express BBN level: 95 dB HL BBN may be more than 95 dB SPL."
+    status: "SPP draft: for discussion"
+  spp-art-status:
+    title: "Acoustic reflexes as a guideline"
+    cards: IMM-03
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "Routine contralateral and ipsilateral ARTs at 0.5, 1 and 2 kHz."
+    bpg: "ARTs are a Practice Guideline (recommended), not a minimum standard. Severe tinnitus, hyperacusis and recruitment are relative contraindications; get explicit consent. Response criterion ≥ 0.02 mmho, repeatable, bracketed −5/+5 dB (same as ours)."
+    why: "No change to what we teach; tell students a full reflex battery is UoA practice."
+    status: "SPP draft: for discussion"

@@ -181,6 +181,7 @@ cards:
   fixes: []
 
 - id: CPA-02
+  also_pods: [spp-cpa]
   title: Find thresholds with play audiometry
   mode: READ-DO
   source: "12.2.4"
@@ -225,6 +226,7 @@ cards:
     - "\"simplist\" corrected."
 
 - id: PIM-01
+  also_pods: [spp-tymp-norms-child]
   title: Do paediatric tympanometry
   mode: READ-DO
   source: "13.1, 13.2"
@@ -267,6 +269,7 @@ cards:
     - "UNHSEIP reference updated from 2016 to the October 2023 edition; protocol unchanged."
 
 - id: PIM-02
+  also_pods: [spp-art-max]
   title: Measure paediatric acoustic reflexes
   mode: READ-DO
   source: "13.3"
@@ -401,3 +404,19 @@ differences:
     bpg: "BSA conditions at about 65 dB HL and descends in 20 dB steps, testing to 25 dB HL in sound field and 20 dB HL under earphones."
     why: "UNHSEIP takes precedence; our 30 dB HL start matches it."
     status: For information
+  spp-tymp-norms-child:
+    title: "Child tympanometry norms"
+    cards: PIM-01
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "'1 year to school age': Y 0.3–1.4; MEP ±100 daPa; TW < 200 daPa; ECV 0.3–0.9 cm³."
+    bpg: "9 months to 13 years: Y 0.2–1.6; TPP +100 to −150 daPa; ECV 0.3–1.5 cm³. Under 9 months: 1 kHz probe, no baseline correction, peaked/flat/indeterminate (as UNHSEIP)."
+    why: "A child at −120 daPa is type C for us, normal in the SPP. Also supports dropping the hand-drawn infant baseline (see infant-baseline). UNHSEIP clients are outside the SPP."
+    status: "SPP draft: for discussion"
+  spp-cpa:
+    title: "CPA conditioning and screening level"
+    cards: CPA-02
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "Start 50 dB HL, then 30 and 20; bracket to 10 dB HL; BC screen to 0 dB HL."
+    bpg: "Conditioning needs two consecutive unprompted correct responses. Then thresholds by modified Hughson-Westlake, or screening to a documented level adequate for speech and language. BC where AC > 20 dB HL or for differential diagnosis."
+    why: "No direct conflict; UNHSEIP governs its own clients. Consider adding the conditioning criterion and 'document the screening level'."
+    status: "SPP draft: for discussion"
