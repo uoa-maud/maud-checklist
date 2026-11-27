@@ -17,7 +17,7 @@ cards:
   blocks:
     - title: Open the interview
       steps:
-        - do: Give your full name and say why you are asking questions.
+        - do: Give your first name and say why you are asking questions.
           ask: "Hi, I'm Sam, a student audiologist. I'll start by asking about your hearing, so we can plan today's tests."
           why: Patients answer more openly when they know who you are and why the questions matter.
         - do: Choose seating and lighting that help communication.
@@ -30,8 +30,9 @@ cards:
         - do: Avoid leading questions and asking several questions at once.
           ask: "Which ear do you feel hears better?"
           why: "\"Your hearing is worse on the left, isn't it?\" invites agreement, not information. Asking two things at once gets an answer to only one."
-        - do: Use plain words. Say "ringing in your ears", not "tinnitus".
-          ask: "Do you ever hear ringing, buzzing or other noises in your ears?"
+        - do: Use plain words, or support "medical" terms with examples. Say "noises in your ears", not just "tinnitus".
+          ask: "Do you ever hear ringing, buzzing or other noises in your ears – what we call tinnitus?"
+          why: "We don't just say \"ringing in the ears\" because for some people tinnitus is not ringing. Many people know what tinnitus is, so it can be clearer and more efficient to say \"tinnitus\" with supporting terms, which also helps if they mishear."
         - do: Check the patient can hear you. Adjust your volume, clarity and speed.
           why: If they mishear your questions, the history is unreliable. How they cope is also your first informal hearing check.
     - title: Communicate
@@ -82,19 +83,19 @@ cards:
           why: "A sudden loss points to an acute insult to the cochlea or nerve (viral, vascular or inflammatory). Hair cells and their blood supply may recover if treatment starts early, so it needs urgent referral (CLS-02). The better ear is tested first, and earlier results show whether the loss is progressing."
         - do: "Tinnitus: side, description, onset, constant, intermittent or pulsatile, annoyance."
           ask: ["Do you hear ringing, buzzing or other sounds in your ears or head?", "Is it in one ear, both, or in your head?", "Does it ever beat in time with your heartbeat?", "How much does it bother you?"]
-          why: "Most tinnitus follows reduced input from a damaged cochlea, which the brain compensates for by turning up its own activity. Tinnitus in one ear needs a one-sided cause, which can include a vestibular schwannoma pressing on that ear's nerve, so it is an NZ referral criterion. Pulsatile tinnitus is usually the sound of turbulent blood flow in a vessel near the ear, or a vascular tumour, and needs medical review. How much it bothers them guides management."
+          why: "Most tinnitus follows reduced input from a damaged cochlea, which the brain compensates for by turning up its own activity. Tinnitus in one ear needs a one-sided cause, which can include a vestibular schwannoma pressing on that ear's nerve, so it can indicate an ENT referral. Pulsatile tinnitus is usually the sound of turbulent blood flow in a vessel near the ear, or a vascular tumour, and needs medical review. How much it bothers them guides management."
         - do: "Vertigo, dizziness or imbalance: onset, trigger, type, duration, recent falls, GP aware."
           ask: ["Have you had any dizziness, spinning or unsteadiness?", "What were you doing when it started, and how long does it last?", "Have you had any falls in the last year?"]
-          why: "Vertigo comes from a mismatch between the balance signals of the two inner ears, or from the brain that integrates them. Attacks of 20 minutes to hours with fluctuating low-frequency loss, roaring tinnitus and fullness fit Ménière's disease (excess endolymph). Brief spins when rolling over fit BPPV. Dizziness with double vision, slurred speech, numbness or weakness may be a brainstem or cerebellar stroke: call 111. Falls risk changes urgency and onward referral."
+          why: "Vertigo comes from a mismatch between the balance signals of the two inner ears, or from the brain that integrates them. Attacks of 20 minutes to hours with fluctuating low-frequency loss, roaring tinnitus and fullness fit Ménière's disease (excess endolymph). Brief spins when rolling over fit BPPV. Acute dizziness with double vision, slurred speech, numbness or weakness may be a brainstem or cerebellar stroke: call 111. Falls risk changes urgency and onward referral."
         - do: "General ear health: pain, discharge, fullness, wax."
           ask: ["Any ear pain, discharge or a blocked feeling?", "Do you use cotton buds, or have your ears cleaned?"]
-          why: "Pain and discharge usually mean infection of the canal skin (otitis externa) or of the middle ear through a perforation. Inflamed skin is fragile and infection can spread on equipment, so refer and avoid probe tests (IMM-01, INF-01). Fullness with a hearing change points to fluid or pressure in the middle ear, or to Ménière's."
+          why: "Pain and discharge usually mean infection of the canal skin (otitis externa) or of the middle ear through a perforation. Inflamed skin is fragile and infection can spread on equipment, so refer and avoid probe tests if concerned (IMM-01, INF-01). Fullness with a hearing change points to fluid or pressure in the middle ear, or to Ménière's."
         - do: "ENT history: ear surgery, treatment, scans; middle ear, throat and sinus problems."
           ask: ["Have you had any ear operations, grommets or scans?", "Any problems with your sinuses or throat?"]
-          why: "After middle ear surgery, grafts and the reconstructed ossicles are still healing, and pressure changes could disturb them, so tympanometry waits (IMM-01). Old surgery or grommets can leave scarring (tympanosclerosis) or a thin, floppy eardrum, which explain an air-bone gap or an unusual tympanogram."
+          why: "After middle ear surgery, grafts and the reconstructed ossicles are still healing, and pressure changes could disturb them, so tympanometry waits (IMM-01). Old surgery or grommets can leave scarring (tympanosclerosis) or a thin, hypermobile eardrum, which explain an air-bone gap or an unusual tympanogram."
         - do: "Loud noise: occupational or recreational, hearing protection."
           ask: ["Have you worked anywhere noisy?", "Do you shoot, ride motorbikes, or play or listen to loud music?", "Did you wear hearing protection?"]
-          why: "Noise damages outer hair cells most in the region tuned to about 3–6 kHz, partly because the ear canal's resonance boosts sound there, giving the typical 4 kHz notch. The damage is permanent, so prevention advice matters. A right-handed shooter's left ear is nearer the muzzle and is usually worse, which can explain an asymmetry, but refer anyway if it meets the NZ criteria."
+          why: "Noise damages outer hair cells most in the region tuned to about 3–6 kHz, partly because the ear canal's resonance boosts sound there, giving the typical 4 kHz notch. The damage is permanent, so prevention advice matters. A right-handed shooter's left ear is nearer the muzzle and is usually worse, which can explain an asymmetry, but refer anyway if it meets referral criteria (CLS-02)."
         - do: "Family history: relatives, age of onset, cause."
           ask: "Does anyone in your family have hearing loss? How old were they when it started?"
           why: "Early-onset loss in the family suggests a genetic cause. In otosclerosis, for example, abnormal bone growth gradually fixes the stapes, giving a conductive loss that often appears in early adulthood. Knowing the pattern helps you predict and counsel about progression."
@@ -123,8 +124,10 @@ cards:
           why: "Bracing means the speculum moves with the head if the patient moves, so it cannot jab the canal."
           watch: "Rest the side of your hand on the head, not just a fingertip."
         - do: Check the outer ear.
-          why: "A scar behind the ear suggests previous mastoid surgery, which changes your choice of transducer (PTA-02)."
+          why: "Check for lumps or bumps that may need a GP check. A scar behind the ear may suggest previous surgery or injury."
         - Check the canal for wax, foreign bodies, discharge, disease and collapsing canals.
+        - do: If there are signs of infection in one ear, change the speculum before looking in the other ear.
+          why: "Changing the speculum avoids carrying infection from one ear to the other (cross-contamination)."
         - do: Check the eardrum for perforations and other changes.
           eg: "Perforation, grommet, retraction, a fluid level or bubbles, redness or bulging."
         - do: Record findings in the otoscopy section of the audiogram.
@@ -196,7 +199,7 @@ differences:
     title: Otoscopy hygiene and order (international)
     label: BSA Ear Examination (2022)
     cards: OTO-01
-    ours: "No guidance on speculum use between ears or which ear to examine first."
+    ours: "Change the speculum before the other ear if there are signs of infection (added Nov 2026, MS). No guidance on which ear to examine first."
     bpg: "Use a different speculum for each ear and never reuse one between people (disposables preferred). Examine the ear least likely to be abnormal first."
     why: "Simple infection-control step worth adding to the card."
     status: To discuss

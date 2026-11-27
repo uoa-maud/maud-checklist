@@ -45,7 +45,7 @@ cards:
           why: "Recent loud noise can cause a temporary threshold shift, so the result may not reflect their usual hearing."
   script:
     - "I'm going to play some beeps to find the quietest sounds you can hear."
-    - "Press the button every time you hear a beep, even if it is very faint. If you think you heard one, press."
+    - "Press the button every time you hear a beep, even if it is very faint. If you think you heard one, press the button."
     - "We will test one ear at a time."
     - "Have you been around any loud noise in the last 24 hours?"
   notes:
