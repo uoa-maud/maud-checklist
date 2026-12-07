@@ -240,7 +240,7 @@ cards:
         - do: At each new frequency, start 15 to 20 dB above the last threshold, unless that level would be uncomfortably loud.
           why: "Starting clearly above threshold reminds the patient what the new pitch sounds like."
         - Repeat in the other ear.
-      pod: [retest, bsa-next-freq]
+      pod: [retest, spp-3k6k, bsa-next-freq]
     - title: Add inter-octave frequencies when
       side: true
       steps:
@@ -733,13 +733,21 @@ differences:
     bpg: "Steady, pulsed or warble are all acceptable up to 8 kHz in 5 dB steps, if documented (Lentz et al., 2017)."
     why: "The NZAS 2024 PTA BPG and BSA (2018) both advise against pulsed tones. Decide whether to keep steady as default but accept documented pulsed tones."
     status: "SPP draft: for discussion"
-  spp-frequencies:
-    title: "Routine 3 and 6 kHz; extended high frequencies"
+  spp-3k6k:
+    title: "3 and 6 kHz no longer a routine minimum"
     cards: PTA-05
     label: "NZAS SPP draft (V2, 2026, under consultation)"
-    ours: "Routine 3 and 6 kHz; inter-octaves when needed."
-    bpg: "Standard: octaves 250 Hz–8 kHz; inter-octaves when adjacent octaves differ by ≥ 20 dB or with complaints and normal thresholds; 1.5/3/6 kHz if NIHL is suspected. Guideline: all inter-octaves; 9–16 kHz for monitoring, tinnitus or ototoxicity. Retest 1 kHz within ±5 dB (guideline)."
-    why: "We exceed the minimum. Routine 3 and 6 kHz becomes UoA practice. Settles retest (±5 dB)."
+    ours: "Test 3 and 6 kHz routinely, in every ear (order 1, 2, 3, 4, 6, 8 kHz), as the NZAS PTA BPG (2024, §5.1) recommends."
+    bpg: "Practice Standard (minimum): octaves 250 Hz–8 kHz only. Test 3 and 6 kHz (and other inter-octaves) only when adjacent octaves differ by 20 dB or more, when the client reports difficulty despite normal thresholds, or (1.5, 3 and 6 kHz) when noise-induced loss is suspected. Testing all inter-octaves becomes a Practice Guideline (recommended, not required)."
+    why: "We go beyond the proposed minimum. Keep routine 3 and 6 kHz as UoA practice: it catches noise notches and mid-high asymmetries, and gives a baseline for monitoring. Students should know that an audiogram without 3 and 6 kHz would still meet the SPP standard, unless one of the triggers above applies."
+    status: "SPP draft: for discussion"
+  spp-frequencies:
+    title: "All inter-octaves and extended high frequencies"
+    cards: PTA-05
+    label: "NZAS SPP draft (V2, 2026, under consultation)"
+    ours: "Inter-octaves (750 Hz, 1.5 kHz) only when needed; no extended high frequencies."
+    bpg: "Guideline: test all inter-octaves for a fuller profile; 9–16 kHz for monitoring, tinnitus with normal thresholds, or noise or ototoxic risk. Retest 1 kHz within ±5 dB (guideline)."
+    why: "Consider adding extended high frequencies where equipment allows. Settles retest (±5 dB). Routine 3 and 6 kHz is a separate point (above)."
     status: "SPP draft: for discussion"
   spp-documentation:
     title: "Departures, consent and records"
