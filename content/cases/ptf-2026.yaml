@@ -53,6 +53,7 @@ cases:
     title: Mr Wong, 77
     links:
       history: https://uoa-maud.github.io/history-taking-simulator/student.html?case=case-ptf07
+      otoscopy: https://uoa-maud.github.io/otoscopy/index.html?case=case_case-7-mr-wong-77_dk5hiu
       pta: https://uoa-maud.github.io/pta-simulator/index.html#c=YAAANSUqWxrnPgEMQhCEMY4ZDiEqUtjnwgEIYxCEIQoZDlUQZFEQYpBCEIQhCDEIQhCFAAAEUUUQAAAAAAAAAAAAAAAAAA
     summary: History through a family interpreter
   PTF08:
@@ -98,6 +99,9 @@ cards:
   - case: PTF06
     sim: otoscopy
     label: Examine both ears of an older adult before choosing transducers
+  - case: PTF07
+    sim: otoscopy
+    label: Examine the ears of a patient who had ear trouble as a child
   PTA-02:
   - case: PTF06
     sim: pta
