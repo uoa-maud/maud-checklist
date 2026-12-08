@@ -1,0 +1,168 @@
+note: Generated from uoa-maud/case-maker cases/ptf-2026/README.md (fictional PTF 2026 teaching cases). Edit there and regenerate the links.
+cases:
+  PTF01:
+    title: Occluded bone
+    links:
+      history: https://uoa-maud.github.io/history-taking-simulator/student.html?case=case-ptf01
+      otoscopy: https://uoa-maud.github.io/otoscopy/index.html?case=case_co_1ziyqa
+      pta: https://uoa-maud.github.io/pta-simulator/index.html#c=YAAANRCFKdBikIUpKDFKYxoZDgxjGQhClMGMQhCEIQoZDlUQZFEQYpBCEIQhCDEIQhCFAAAEUUUQAAAAAAAAAAAAAAAAAA
+      speech: https://uoa-maud.github.io/speech-testing-simulator/index.html?case=WyJjbS1jMWEwMDAwMSIsIlBURjAxIE9jY2x1ZGVkIGJvbmUiLFsxMCwzNSw0MCwxMDAsMTAwLDUwLDI1LDYwLDY1LDc1LDEwMF0sWzUsNSw1LDEwMCwxMDAsMTUsMjUsMjUsNjUsNDAsMTAwXV0
+      immittance: https://uoa-maud.github.io/immittance-simulator/index.html#case=MhR-zwMj_______-AQIz9ngoFaVVX__2kAhQVEYwMSBPY2NsdWRlZCBib25l
+    summary: Unilateral conductive loss (otosclerosis pattern)
+  PTF02:
+    title: Nowhere to hide
+    links:
+      history: https://uoa-maud.github.io/history-taking-simulator/student.html?case=case-ptf02
+      otoscopy: https://uoa-maud.github.io/otoscopy/index.html?case=case_ptf-02-nowhere-to-hide_kmnhs9
+      pta: https://uoa-maud.github.io/pta-simulator/index.html#c=YAAANRCEIUpjHOYxa1KUpSoZDgxkIQhSlMYxa1KUta4ZDlUQZFEQYpBCEIQhCDEIQhCFAAAEUUUQAAAAAAAAAAAAAAAAAA
+      speech: https://uoa-maud.github.io/speech-testing-simulator/index.html?case=WyJjbS1jMWEwMDAwMiIsIlBURjAyIE5vd2hlcmUgdG8gaGlkZSIsWzEwLDU1LDUwLDEwMCwxMDAsNjAsMjUsNzAsNjUsODUsMTAwXSxbNSw1MCw1MCwxMDAsMTAwLDYwLDI1LDcwLDY1LDg1LDEwMF1d
+      immittance: https://uoa-maud.github.io/immittance-simulator/index.html#case=OAqAKAAD_______-AUBUAFoAH_______8AhQVEYwMiBOb3doZXJlIHRvIGhpZGU
+    summary: Bilateral conductive loss with a perforation
+  PTF03:
+    title: The storyteller
+    links:
+      history: https://uoa-maud.github.io/history-taking-simulator/student.html?case=case-ptf03
+      pta: https://uoa-maud.github.io/pta-simulator/index.html#c=YAAANRSmMdC2sWEIQhCGIQoZDhTGMhLXuYEIQhCGMY4ZDlUQZFEQYpBCEIQhCDEIQhCFAAAEUUUQAAAAAAAAAAAAAAAAAA
+      speech: https://uoa-maud.github.io/speech-testing-simulator/index.html?case=WyJjbS1jMWEwMDAwMyIsIlBURjAzIFRoZSBzdG9yeXRlbGxlciIsWzE1LDE1LDAsMTAwLDEwMCwyNSwyNSwzNSw2NSw1MCwxMDBdLFsxNSwxNSw1LDEwMCwxMDAsMzAsMjUsNDAsNjUsNTUsMTAwXV0
+      immittance: https://uoa-maud.github.io/immittance-simulator/index.html#case=MEZ-zwUCqqq0qqq0AQIz9ngoFVVVpVVVoAhQVEYwMyBUaGUgc3Rvcnl0ZWxsZXI
+    summary: Noise-induced loss; talkative patient
+  PTF04:
+    title: Click-happy
+    links:
+      history: https://uoa-maud.github.io/history-taking-simulator/student.html?case=case-ptf04
+      pta: https://uoa-maud.github.io/pta-simulator/index.html#c=YAAAKhCEIUp0qTFDIcIQpSlQpSooZDlUQZFEQYpBCEIQhCDEIQhCFCo2UUUUQAAAAAAAAAAAAAAAAAA
+    summary: Unreliable responder
+  PTF05:
+    title: One side quiet
+    links:
+      history: https://uoa-maud.github.io/history-taking-simulator/student.html?case=case-ptf05
+      pta: https://uoa-maud.github.io/pta-simulator/index.html#c=YAAAKh0JSpbGudFDIcIQhClKYx4oZDlUQZFEQYpBCEIQhCDEIQhCFAAAEUUUQAAAAAAAAAAAAAAAAAA
+      speech: https://uoa-maud.github.io/speech-testing-simulator/index.html?case=WyJjbS1jMWEwMDAwNSIsIlBURjA1IE9uZSBzaWRlIHF1aWV0IixbMjUsMjUsMCw1NiwzNiw1MCwxNiw2MCw0MCw3NSw1Nl0sWzEwLDEwLDAsMTAwLDEwMCwxNSwyNSwyNSw2NSw0MCwxMDBdXQ
+      immittance: https://uoa-maud.github.io/immittance-simulator/index.html#case=MEZ-zwUD___-qqqqAQIz9ngoFVVVX___8AhQVEYwNSBPbmUgc2lkZSBxdWlldA
+    summary: Asymmetric loss with retrocochlear signs
+  PTF06:
+    title: Floppy ears
+    links:
+      history: https://uoa-maud.github.io/history-taking-simulator/student.html?case=case-ptf06
+      pta: https://uoa-maud.github.io/pta-simulator/index.html#c=YAAALxjnOhK2OfFDIcMdCEpW1z4oZDlUQZFEQYpBCEIQhCDEIQhCFAAAEUQQhDIUxzmiAAAAAAAAAAAAAAAAAA
+      speech: https://uoa-maud.github.io/speech-testing-simulator/index.html?case=WyJjbS1jMWEwMDAwNiIsIlBURjA2IEZsb3BweSBlYXJzIixbMjAsMjAsMCwxMDAsMTAwLDM1LDI1LDQ1LDY1LDYwLDEwMF0sWzIwLDIwLDAsMTAwLDEwMCwzNSwyNSw0NSw2NSw2MCwxMDBdXQ
+      immittance: https://uoa-maud.github.io/immittance-simulator/index.html#case=NNKADcPCvr7Ivr7IAYIz9looFVVVpVVVoAhQVEYwNiBGbG9wcHkgZWFycw
+    summary: Collapsing canal and a hypermobile eardrum
+  PTF07:
+    title: Through another voice
+    links:
+      history: https://uoa-maud.github.io/history-taking-simulator/student.html?case=case-ptf07
+      pta: https://uoa-maud.github.io/pta-simulator/index.html#c=YAAANSUqWxrnPgEMQhCEMY4ZDiEqUtjnwgEIYxCEIQoZDlUQZFEQYpBCEIQhCDEIQhCFAAAEUUUQAAAAAAAAAAAAAAAAAA
+    summary: History through a family interpreter
+  PTF09:
+    title: No means no
+    links:
+      history: https://uoa-maud.github.io/history-taking-simulator/student.html?case=case-ptf09
+      play: https://uoa-maud.github.io/play-simulator/index.html#case=~EAAWkEoDJaPGSgeMkY8AIcZyFIYhxnIYhxFQVEYwOSBObyBtZWFucyBubzQteWVhci1vbGQsIHNoeSB3aXRoIG5ldyBhZHVsdHMsIHNheXMgIm5vIiB0byBxdWVzdGlvbnMuIFRocmVlIGVhciBpbmZlY3Rpb25zIHRoaXMgd2ludGVyLg
+      immittance: https://uoa-maud.github.io/immittance-simulator/index.html#case=OAqACMAD_______-AUBUAEYAH_______8AhQVEYwOSBObyBtZWFucyBubw
+    summary: 4-year-old with glue ear (play audiometry)
+cards:
+  HX-01:
+  - case: PTF03
+    sim: history
+    label: 'A talkative patient: follow his lead, redirect politely, keep to about 15 minutes'
+  - case: PTF07
+    sim: history
+    label: Interviewing through a family interpreter
+  HX-02:
+  - case: PTF03
+    sim: history
+    label: A full history from a retired mechanic
+  - case: PTF01
+    sim: history
+    label: Ask about relatives in a way that gets a real answer
+  - case: PTF02
+    sim: history
+    label: History for a patient with long-standing ear problems
+  OTO-01:
+  - case: PTF01
+    sim: otoscopy
+    label: Examine both ears and decide what the findings mean for testing
+  - case: PTF02
+    sim: otoscopy
+    label: Examine both ears of a patient with a leaking ear
+  PTA-02:
+  - case: PTF06
+    sim: pta
+    label: 'An older adult: choose your transducer and check the result makes sense'
+  - case: PTF01
+    sim: pta
+    label: Choose the transducer after otoscopy
+  PTA-05:
+  - case: PTF04
+    sim: pta
+    label: A nervous first-time patient
+  PTA-06:
+  - case: PTF01
+    sim: pta
+    label: Which ear to test first for bone conduction
+  MSK-01:
+  - case: PTF01
+    sim: pta
+    label: Decide when to mask AC, BC and speech
+  MSK-02:
+  - case: PTF01
+    sim: pta
+    label: Plateau masking for bone conduction
+  - case: PTF02
+    sim: pta
+    label: Plateau masking in a harder case
+  SPA-02:
+  - case: PTF05
+    sim: speech
+    label: Measure and record a full PI function
+  SPM-01:
+  - case: PTF01
+    sim: speech
+    label: Decide on and set speech masking
+  - case: PTF05
+    sim: speech
+    label: Speech masking in an asymmetric loss
+  IMM-02:
+  - case: PTF02
+    sim: immittance
+    label: Classify the tympanograms, including ear-canal volume
+  - case: PTF06
+    sim: immittance
+    label: Classify the tympanograms in an older adult
+  IMM-03:
+  - case: PTF05
+    sim: immittance
+    label: Measure and interpret the reflex pattern
+  - case: PTF01
+    sim: immittance
+    label: Measure and interpret the reflex pattern
+  - case: PTF06
+    sim: immittance
+    label: Judge which traces are real reflexes
+  CPA-01:
+  - case: PTF09
+    sim: history
+    label: Quick history from a caregiver before play audiometry
+  CPA-02:
+  - case: PTF09
+    sim: play
+    label: Play audiometry with a shy 4-year-old
+  PIM-01:
+  - case: PTF09
+    sim: immittance
+    label: Tympanometry for a 4-year-old with recent ear infections
+  CLS-02:
+  - case: PTF05
+    sim: history
+    label: Decide on referral
+  - case: PTF02
+    sim: history
+    label: Decide on referral and how urgent it is
+  - case: PTF03
+    sim: pta
+    label: Decide on referral for an asymmetry
+  FBM-01:
+  - case: PTF05
+    sim: history
+    label: Explain an asymmetric result to a worried patient

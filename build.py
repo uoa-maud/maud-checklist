@@ -32,6 +32,23 @@ for m in modules:
         c["dir"] = m["id"]
         cards.append(c)
 
+# Practice cases (content/cases/*.yaml): simulator links for a ready-made case,
+# attached to the cards they practise as c["cases"].
+SIM_NAMES = {"history": "history simulator", "otoscopy": "otoscopy simulator", "pta": "PTA simulator",
+             "play": "play audiometry simulator", "speech": "speech simulator", "immittance": "immittance simulator",
+             "dpoae": "DPOAE simulator", "abr": "ABR simulator"}
+_card_index = {c["id"]: c for c in cards}
+for f in sorted((ROOT / "content" / "cases").glob("*.yaml")):
+    d = yaml.safe_load(f.read_text(encoding="utf-8"))
+    for cid, links in (d.get("cards") or {}).items():
+        assert cid in _card_index, f"{f.name}: unknown card {cid}"
+        for l in links:
+            case = d["cases"][l["case"]]
+            _card_index[cid].setdefault("cases", []).append({
+                "id": l["case"], "title": case["title"], "summary": case.get("summary", ""),
+                "url": case["links"][l["sim"]], "sim": SIM_NAMES.get(l["sim"], l["sim"]), "label": l["label"],
+            })
+
 def qr_svg(url):
     img = qrcode.make(url, image_factory=qrcode.image.svg.SvgPathImage, box_size=10, border=1)
     buf = io.BytesIO(); img.save(buf)
@@ -275,12 +292,15 @@ T["page"] = r"""{% from 'card' import card with context %}
 {% if c.media_planned %}<p class="src">Media still to make:</p><ul class="planned">{% for m in c.media_planned %}<li>{{ m }}</li>{% endfor %}</ul>{% endif %}
 </div></details>{% endif %}
 
-{% if c.sim or c.demos %}<details class="layer" open><summary>Try it <span class="hint">{{ 'interactive demos and the simulator' if c.demos else 'practise in the simulator' }}</span></summary>
+{% if c.sim or c.demos or c.cases %}<details class="layer" open><summary>Try it <span class="hint">{{ 'interactive demos and the simulator' if c.demos else 'practise in the simulator' }}</span></summary>
 {% for d in c.demos or [] %}<div class="layer-body try">
 <a class="btn" href="../{{ d.url }}">Open the {{ d.name }}</a><span>{{ d.label }}</span>
 </div>{% endfor %}
 {% if c.sim %}<div class="layer-body try">
 <a class="btn" href="{{ c.sim.url }}" target="_blank" rel="noopener">Open the {{ c.sim.name }}</a><span>{{ c.sim.label }}</span>
+</div>{% endif %}
+{% if c.cases %}<div class="layer-body try-cases"><p class="src">Practice cases (fictional patients)</p>
+{% for k in c.cases %}<div class="try"><a class="btn" href="{{ k.url }}" target="_blank" rel="noopener">{{ k.id }} {{ k.title }}</a><span>{{ k.label }} <span class="hint">({{ k.sim }})</span></span></div>{% endfor %}
 </div>{% endif %}</details>{% endif %}
 
 <details class="layer" open id="ptf"><summary>PTF tips <span class="hint">advice from our clinical teachers</span></summary><div class="layer-body">

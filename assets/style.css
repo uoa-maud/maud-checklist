@@ -288,3 +288,7 @@ table.topics td[data-l]:not(:empty)::before{content:attr(data-l);display:block;f
 .topics-block{padding:10px 16px 6px;border-top:1px solid var(--tint-20)}
 .topics-block td:first-child{width:24%}.topics-block td.c-ask{width:38%}
 .steps li.has-more:has(.pod-mark){padding-right:56px}.steps li.has-more .pod-mark{right:28px}
+
+/* Practice cases under "Try it" */
+.try-cases .try + .try { margin-top: 8px; }
+.try-cases .btn { min-width: 12em; }
